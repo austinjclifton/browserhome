@@ -7,6 +7,7 @@ import { initWeather } from './weather.js';
 import { initLinks } from './links.js';
 import { initCrypto } from './crypto.js';
 import { updateCurrentTime } from './clock.js';
+import { LIVE_API_REQUESTS_ENABLED } from './config.js';
 
 
 
@@ -104,12 +105,15 @@ function init() {
     const { header, titleElement, clockElement } = createHeader();
     document.body.insertBefore(header, document.body.firstChild);
 
-    // Initialize widgets in parallel (non-blocking)
-    Promise.all([
-        initWeather(),
-        initLinks(),
-        initCrypto()
-    ]).catch(error => {
+    // Initialize widgets in parallel (non-blocking). Weather and crypto are
+    // grouped behind the central live-request switch to prevent accidental API
+    // traffic while developing locally.
+    const widgetInitializers = [initLinks()];
+    if (LIVE_API_REQUESTS_ENABLED) {
+        widgetInitializers.push(initWeather(), initCrypto());
+    }
+
+    Promise.all(widgetInitializers).catch(error => {
         console.error('Error initializing widgets:', error);
     });
 

@@ -4,6 +4,7 @@
  */
 
 import { createWeatherStructure } from './utils/weather-structure.js';
+import { LIVE_API_REQUESTS_ENABLED } from './config.js';
 
 // Default coordinates (RIT campus) - used as fallback when geolocation is unavailable or denied
 const defaultCoords = { latitude: 43.085556, longitude: -77.656912 };
@@ -203,6 +204,10 @@ async function fetchWeather(latitude, longitude) {
  * Falls back to default coordinates if geolocation is unavailable or denied
  */
 export async function initWeather() {
+    if (!LIVE_API_REQUESTS_ENABLED) {
+        return;
+    }
+
     // Create and append weather widget structure to main container
     const mainContainer = document.querySelector('main.container');
     const weatherContainer = createWeatherStructure();

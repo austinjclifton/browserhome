@@ -3,6 +3,8 @@
  * Fetches and displays cryptocurrency data
  */
 
+import { LIVE_API_REQUESTS_ENABLED } from './config.js';
+
 // Cryptocurrency IDs for CoinPaprika API (format: slug-id)
 // These correspond to: XRP, Bitcoin, Ethereum, Solana, USD Coin
 const cryptoIds = ['xrp-xrp', 'btc-bitcoin', 'eth-ethereum', 'sol-solana', 'usdc-usd-coin'];
@@ -117,6 +119,10 @@ function createCryptoContainer() {
  * Initializes crypto widget
  */
 export async function initCrypto() {
+    if (!LIVE_API_REQUESTS_ENABLED) {
+        return;
+    }
+
     // Create crypto container structure
     const mainContainer = document.querySelector('main.container');
     if (!mainContainer) {

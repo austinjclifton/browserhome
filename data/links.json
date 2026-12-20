@@ -17,6 +17,18 @@
     "icon": "./images/links/github.svg",
     "section": "general"
   },
+  {
+    "name": "linkedin",
+    "url": "https://www.linkedin.com/in/austinjclifton/",
+    "icon": "./images/links/linkedin.svg",
+    "section": "general"
+  },
+  {
+    "name": "E-ZPass",
+    "url": "https://www.e-zpassgroup.org/",
+    "icon": "./images/links/ezpass.svg",
+    "section": "general"
+  },
 
 
   {
@@ -26,7 +38,7 @@
     "section": "email"
   },
   {
-    "name": "gmail - revolvingrodent",
+    "name": "gmail - ajcdev0",
     "url": "https://mail.google.com/mail/u/2/#inbox",
     "icon": "./images/links/gmail.svg",
     "section": "email"
@@ -38,8 +50,8 @@
     "section": "email"
   },
   {
-    "name": "gmail - ajcdev0",
-    "url": "https://mail.google.com/mail/u/4/#inbox",
+    "name": "gmail - revolvingrodent",
+    "url": "https://mail.google.com/mail/u/1/#inbox",
     "icon": "./images/links/gmail.svg",
     "section": "email"
   },
@@ -49,7 +61,21 @@
     "icon": "./images/links/proton.svg",
     "section": "email"
   },
+  {
+    "name": "outlook - sunypoly",
+    "url": "https://outlook.office.com/mail/",
+    "icon": "./images/links/outlook.svg",
+    "section": "email"
+  },
 
+
+
+  {
+    "name": "mylearning - sunypoly",
+    "url": "https://mylearning.suny.edu/d2l/home/219852",
+    "icon": "./images/links/sunypoly.png",
+    "section": "school"
+  },
 
 
   {
@@ -77,37 +103,47 @@
     "section": "streaming"
   },
 
-
-
   {
-    "name": "teal",
-    "url": "https://app.tealhq.com/job-tracker/",
-    "icon": "./images/links/teal.svg",
-    "section": "work"
+    "name": "Supabase",
+    "url": "https://supabase.com/",
+    "icon": "./images/links/supabase.svg",
+    "section": "code"
   },
   {
-    "name": "linkedin",
-    "url": "https://www.linkedin.com/in/austinjclifton/",
-    "icon": "./images/links/linkedin.svg",
-    "section": "work"
+    "name": "App Store Connect",
+    "url": "https://appstoreconnect.apple.com/",
+    "icon": "./images/links/appstoreconnect.svg",
+    "section": "code"
   },
   {
-    "name": "indeed",
-    "url": "https://profile.indeed.com/?hl=en_US&co=US&from=gnav-homepage",
-    "icon": "./images/links/indeed.svg",
-    "section": "work"
+    "name": "Google AdMob",
+    "url": "https://admob.google.com/",
+    "icon": "./images/links/googleadmob.svg",
+    "section": "code"
   },
   {
-    "name": "zip recruiter",
-    "url": "https://www.ziprecruiter.com/jobseeker/home",
-    "icon": "./images/links/ziprecruiter.svg",
-    "section": "work"
+    "name": "Namecheap",
+    "url": "https://www.namecheap.com/",
+    "icon": "./images/links/namecheap.svg",
+    "section": "code"
   },
   {
-    "name": "wellfound",
-    "url": "https://wellfound.com/jobs",
-    "icon": "./images/links/wellfound.svg",
-    "section": "work"
+    "name": "Resend",
+    "url": "https://resend.com/",
+    "icon": "./images/links/resend.svg",
+    "section": "code"
+  },
+  {
+    "name": "The Rundown API",
+    "url": "https://therundown.io/account/dashboard",
+    "icon": "./images/links/therundown.svg",
+    "section": "code"
+  },
+  {
+    "name": "Formspree",
+    "url": "https://formspree.io/forms/xbgrlvge/overview",
+    "icon": "./images/links/formspree.svg",
+    "section": "code"
   },
 
   
@@ -228,80 +264,5 @@
     "url": "https://easings.net/",
     "icon": "./images/links/easings.png",
     "section": "helpful"
-  },
-
-  {
-    "name": "react",
-    "url": "https://react.dev/reference/react",
-    "icon": "./images/links/react.svg",
-    "section": "doc"
-  },
-  {
-    "name": "swift",
-    "url": "https://developer.apple.com/documentation/swift",
-    "icon": "./images/links/swift.png",
-    "section": "doc"
-  },
-  {
-    "name": "swiftUI",
-    "url": "https://developer.apple.com/documentation/swiftui",
-    "icon": "./images/links/swift.png",
-    "section": "doc"
-  },
-  {
-    "name": "flutter",
-    "url": "https://docs.flutter.dev/",
-    "icon": "./images/links/flutter.svg",
-    "section": "doc"
-  },
-  {
-    "name": "php",
-    "url": "https://www.php.net/manual/en/",
-    "icon": "./images/links/php.svg",
-    "section": "doc"
-  },
-
-  {
-    "name": "Slack",
-    "url": "https://app.slack.com/client/E018A0NHZNY/C06G48YRWUB",
-    "icon": "./images/links/slack.svg",
-    "section": "studio"
-  },
-  {
-    "name": "Trello",
-    "url": "https://trello.com/u/austinclifton/boards",
-    "icon": "./images/links/trello.svg",
-    "section": "studio"
-  },
-  {
-    "name": "Mermaid",
-    "url": "https://www.mermaidchart.com/app/dashboard",
-    "icon": "./images/links/mermaid.svg",
-    "section": "studio"
-  },
-  {
-    "name": "Figma",
-    "url": "https://www.figma.com/files/team/1156691374259165780/recents-and-sharing?fuid=1156691366469928423",
-    "icon": "./images/links/figma.svg",
-    "section": "studio"
-  },
-  {
-    "name": "Lucidchart",
-    "url": "https://lucid.app/documents#/home",
-    "icon": "./images/links/lucid.svg",
-    "section": "studio"
-  },
-
-  {
-    "name": "eBay",
-    "url": "https://www.ebay.com/",
-    "icon": "./images/links/ebay.svg",
-    "section": "cards"
-  },
-  {
-    "name": "PriceCharting",
-    "url": "https://www.pricecharting.com",
-    "icon": "./images/links/pricecharting.webp",
-    "section": "cards"
   }
 ]

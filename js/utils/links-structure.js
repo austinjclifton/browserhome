@@ -8,18 +8,16 @@
  */
 const SECTION_CONFIG = {
     general: 'general',
+    vpsProjects: 'vps projects',
+    vercelProjects: 'vercel projects',
+    streaming: 'streaming',
     email: 'email',
     school: 'school',
-    work: 'work',
     code: 'code',
-    studio: 'studio software',
     banks: 'banks',
-    streaming: 'streaming',
-    games: 'games',
-    project: 'projects',
     helpful: 'helpful',
-    doc: 'documentations',
-    cards: 'cards'
+    games: 'games',
+    project: 'projects'
 };
 
 /**
